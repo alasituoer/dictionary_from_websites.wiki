@@ -1,5 +1,3 @@
-## CentOS 安装 PyV8
-
 ### 配置依赖环境
 
     yum install scons boost-devel boost-python python-devel
